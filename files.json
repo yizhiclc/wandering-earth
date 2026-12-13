@@ -1,0 +1,1116 @@
+{
+  "repository": "yizhiclc/wandering-earth",
+  "version": "v1.0.0",
+  "assets": [
+    {
+      "name": "Above-the-Clouds-46s.mp4",
+      "description": "云端之上 · 一镜到底｜配乐修订版 · 46 秒",
+      "bytes": 126085446,
+      "sha256": "70649779552e73205982a93965ce8573e8518a2c0a337a79d34302c170dea840",
+      "files": [
+        {
+          "path": "云端之上_一镜到底_配乐修订版.mp4",
+          "sha256": "70649779552e73205982a93965ce8573e8518a2c0a337a79d34302c170dea840",
+          "bytes": 126085446,
+          "originals": [
+            "云端之上_一镜到底_配乐修订版.mp4"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Above-the-Clouds-113s.mp4",
+      "description": "云端之上 · 正片与花絮｜113 秒",
+      "bytes": 277400179,
+      "sha256": "a10fadf46cb4ba24557378e59879314539f87f0eab3fbf495f84d97b93b6e106",
+      "files": [
+        {
+          "path": "云端之上_正片与花絮.mp4",
+          "sha256": "a10fadf46cb4ba24557378e59879314539f87f0eab3fbf495f84d97b93b6e106",
+          "bytes": 277400179,
+          "originals": [
+            "云端之上_正片与花絮.mp4"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Making-of-76s.mp4",
+      "description": "从零到点火 · 红白题字版｜76 秒",
+      "bytes": 189552734,
+      "sha256": "c6bbb5c8e61b4adc46cb0519c7d27392676f863b94c34ff847d6ba13056ff9ca",
+      "files": [
+        {
+          "path": "行星发动机_从零到点火_红白题字版.mp4",
+          "sha256": "c6bbb5c8e61b4adc46cb0519c7d27392676f863b94c34ff847d6ba13056ff9ca",
+          "bytes": 189552734,
+          "originals": [
+            "行星发动机_从零到点火_红白题字版.mp4"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ignition-16s.mp4",
+      "description": "苏拉威西三号 · 点火｜16 秒",
+      "bytes": 59066939,
+      "sha256": "49793f66e5c0c03c8406cee93d74699013cd3d364b77e9dbb443f6a7ffe70676",
+      "files": [
+        {
+          "path": "苏拉威西三号_点火.mp4",
+          "sha256": "49793f66e5c0c03c8406cee93d74699013cd3d364b77e9dbb443f6a7ffe70676",
+          "bytes": 59066939,
+          "originals": [
+            "苏拉威西三号_点火.mp4"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nozzle-9s.mp4",
+      "description": "喷口联动侧拍｜9 秒",
+      "bytes": 26536589,
+      "sha256": "d3d001455d187297c417bdd02a8f0bace1f26ec34e386d2a8dedf549544d2a4b",
+      "files": [
+        {
+          "path": "云端之上_喷口联动侧拍.mp4",
+          "sha256": "d3d001455d187297c417bdd02a8f0bace1f26ec34e386d2a8dedf549544d2a4b",
+          "bytes": 26536589,
+          "originals": [
+            "云端之上_喷口联动侧拍.mp4"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "01-Engine.zip",
+      "description": "01  行星发动机｜Blender 总装、点火声、重建源码与指南",
+      "bytes": 181728667,
+      "sha256": "58df788e14dcc31bd6034daef096d717100c8602f3ba17ee605132e2cb02d079",
+      "files": [
+        {
+          "path": "苏拉威西三号_总装尺寸与拍摄指南.pdf",
+          "sha256": "ee463b509b67c3481acee7e31e77cda500d7972848612b09fe3af54ba79d0159",
+          "bytes": 34843828,
+          "originals": [
+            "苏拉威西三号_总装尺寸与拍摄指南.pdf"
+          ]
+        },
+        {
+          "path": "苏拉威西三号_点火.wav",
+          "sha256": "6fa8211528e489fd35b934b515e08805ef6c1f135d445e5bf7708c9327128ada",
+          "bytes": 3072078,
+          "originals": [
+            "苏拉威西三号_点火.wav"
+          ]
+        },
+        {
+          "path": "苏拉威西三号_行星发动机.blend",
+          "sha256": "f6de3a4ce2ba6fd69b6956275823e9d5e8986219615d426f1c39a83451584257",
+          "bytes": 107517988,
+          "originals": [
+            "苏拉威西三号_行星发动机.blend"
+          ]
+        },
+        {
+          "path": "苏拉威西三号_重建源码.zip",
+          "sha256": "591364643cb80f1a70c5e13ba3bd4fe1d0a17d1939166a358b7cce48c41f74fd",
+          "bytes": 36510992,
+          "originals": [
+            "苏拉威西三号_重建源码.zip"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "02-Flight.zip",
+      "description": "02  云端之上｜长镜头场景、独立音轨与重剪指南",
+      "bytes": 455626409,
+      "sha256": "80350e8f199475b5c7502656c33565ce200ffb7168d4fc3413ce63ccd3cdf294",
+      "files": [
+        {
+          "path": "云端之上_一镜到底.blend",
+          "sha256": "9a54491349d8afb4578d906d72ed0e8d38cb6c192d45d730f473d79eb6d147c5",
+          "bytes": 403574308,
+          "originals": [
+            "云端之上_一镜到底.blend"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/云端之上_镜头与重剪指南.pdf",
+          "sha256": "f160c6d1709b5e582d962aa051f96cd2154c2a2c6083eff3bca08cd738f2c29d",
+          "bytes": 13713953,
+          "originals": [
+            "云端之上_剪辑工程/云端之上_镜头与重剪指南.pdf"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/独立版声音/环境与机械.wav",
+          "sha256": "102563996ffdffd67f1bc73e7440a6459ee860d970818de574b8f556197865da",
+          "bytes": 13248044,
+          "originals": [
+            "云端之上_剪辑工程/独立版声音/环境与机械.wav"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/独立版声音/配乐与音效.wav",
+          "sha256": "79b6cb4ab2f64d085e18054e9afb624d5aa31720228180dbd27efb139fafdee1",
+          "bytes": 13248044,
+          "originals": [
+            "云端之上_剪辑工程/独立版声音/配乐与音效.wav"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/独立版声音/配乐与音效_修订版.wav",
+          "sha256": "19bbd303fd066e08208d02b352ef9207cec9e01d233a95a65259b21a6a4ba40e",
+          "bytes": 13248044,
+          "originals": [
+            "云端之上_剪辑工程/独立版声音/配乐与音效_修订版.wav"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "03-Assembly.zip",
+      "description": "03  从零到点火｜装配、材质、灯光与喷流场景",
+      "bytes": 229612781,
+      "sha256": "0b32bb007c1a009f36d9ee6b466693d1707636ae1f9b1335ad21b44517dd9887",
+      "files": [
+        {
+          "path": "宣传片工程/云雾喷流与合成.blend",
+          "sha256": "985b972f1c5d968829148d6035fa4f597c286791b94536c93beef948fdf232d6",
+          "bytes": 102165432,
+          "originals": [
+            "宣传片工程/云雾喷流与合成.blend"
+          ]
+        },
+        {
+          "path": "宣传片工程/六帧预览.jpg",
+          "sha256": "04c97e76854f50ecb429f618fece068fb983b4c29ec9892bf766f17f5b052ab9",
+          "bytes": 1165973,
+          "originals": [
+            "宣传片工程/六帧预览.jpg"
+          ]
+        },
+        {
+          "path": "宣传片工程/材质地形与灯光.blend",
+          "sha256": "89408ee0b6ae5a763a779e5ec5c774ff74010b13c00ffa5b6b47c440a6058f8c",
+          "bytes": 102772555,
+          "originals": [
+            "宣传片工程/材质地形与灯光.blend"
+          ]
+        },
+        {
+          "path": "宣传片工程/装配动画_40秒.blend",
+          "sha256": "ad7d97fb0ed31c854fab375a6915e89528a253df48893f00a7751831d58289f6",
+          "bytes": 23508179,
+          "originals": [
+            "宣传片工程/装配动画_40秒.blend"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "04-Timelines.zip",
+      "description": "04  剪辑台｜Blender、Premiere XML、字幕、分轨与重剪说明",
+      "bytes": 128645508,
+      "sha256": "c59d54c60aa85665f2196dfc0494e6d37dc41d090df2c6f779d336157fe46c09",
+      "files": [
+        {
+          "path": "云端之上_剪辑工程/Media/Assembly.wav",
+          "sha256": "3d4082f5d5a83c918e2bb6f2f8a4b9234d7437867eed692ce1f3e30994923193",
+          "bytes": 17280044,
+          "originals": [
+            "云端之上_剪辑工程/Media/Assembly.wav"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/Bridge.wav",
+          "sha256": "376ca5cbdf34040074e4781f7ffbca4a45357e7621dfc17be2d53c0de80f067b",
+          "bytes": 13248044,
+          "originals": [
+            "云端之上_剪辑工程/Media/Bridge.wav"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/Cue.wav",
+          "sha256": "aed22d2854c729cbe932b6174ae72511530fb79566b33ed498e9a4c2485ea068",
+          "bytes": 32544044,
+          "originals": [
+            "云端之上_剪辑工程/Media/Cue.wav"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/Gantry.wav",
+          "sha256": "e3636fc702137daf7cd655766f22f94cdf87dd4639c585ab3ceb896a477d37d6",
+          "bytes": 13248044,
+          "originals": [
+            "云端之上_剪辑工程/Media/Gantry.wav"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/Orbit.wav",
+          "sha256": "ccf82c56bbd22d794d52262cc71c6424d84ea1a2e0fce4e5cc1e8ff54012dcb1",
+          "bytes": 13248044,
+          "originals": [
+            "云端之上_剪辑工程/Media/Orbit.wav"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/Pressure.wav",
+          "sha256": "67945353ee047b4f283ca891f7037dd31e360559eed6594583b024ae9806ac80",
+          "bytes": 13248044,
+          "originals": [
+            "云端之上_剪辑工程/Media/Pressure.wav"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/Squall.wav",
+          "sha256": "7908d84a0dd2582205387d958800a4eb924e4303aa970d36da9a02e07b73b2bb",
+          "bytes": 13248044,
+          "originals": [
+            "云端之上_剪辑工程/Media/Squall.wav"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/Tail.wav",
+          "sha256": "cb29a872dbe84ee537df725892496fb0e92d1813a2955e231b96b52bbc5efec1",
+          "bytes": 2016044,
+          "originals": [
+            "云端之上_剪辑工程/Media/Tail.wav"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/云端之上_113秒.xml",
+          "sha256": "744f984f007ee3eed8cf8f2069c98d9755457bf710dfdc804f89108bd723ccf9",
+          "bytes": 125410,
+          "originals": [
+            "云端之上_剪辑工程/云端之上_113秒.xml"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/剪辑台_113秒.blend",
+          "sha256": "9b06b3ea3446dabcd3fdf107920a3d9f0a8e6fcf7cca0403d30bee284556bf83",
+          "bytes": 84539,
+          "originals": [
+            "云端之上_剪辑工程/剪辑台_113秒.blend"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/花絮解说_可选.srt",
+          "sha256": "0bd7bd69955379fe33a6c383533df3893ebacd2beb3b67a49d5c1151af98e6ba",
+          "bytes": 1694,
+          "originals": [
+            "云端之上_剪辑工程/花絮解说_可选.srt"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/flight.wav",
+          "sha256": "680cdeae8e373489f34aa9f3ee69c2e0d0a66cbbece7f6f342e39ad0bd45dc54",
+          "bytes": 4608102,
+          "originals": [
+            "宣传片工程/Media/flight.wav"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/mechanics.wav",
+          "sha256": "21f724fdf3a27612fda503485e1f428a9fce236b047b446223ae047abcbd62c0",
+          "bytes": 17568102,
+          "originals": [
+            "宣传片工程/Media/mechanics.wav"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/music.wav",
+          "sha256": "65fec0e5d39a1706f2503d53dbd42dd67068f9b0871ad78c4263904aeed8cffd",
+          "bytes": 21888102,
+          "originals": [
+            "宣传片工程/Media/music.wav"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/从零到点火.xml",
+          "sha256": "7bb4aa3ba183c6ee58be1e368d1485a40ba32cd9957378e0b16509071e51b210",
+          "bytes": 107837,
+          "originals": [
+            "宣传片工程/从零到点火.xml"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/从零到点火_红白题字版.xml",
+          "sha256": "e4460061de130ad83b454fea1c50cf279cc6735c13a0940b7e571062c364349e",
+          "bytes": 108184,
+          "originals": [
+            "宣传片工程/从零到点火_红白题字版.xml"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/分镜与重剪指南.pdf",
+          "sha256": "e193698dec6baa376e3188396513d1174766a6684d36152dca7197b3959f386a",
+          "bytes": 4786172,
+          "originals": [
+            "宣传片工程/分镜与重剪指南.pdf"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/分镜与重剪指南_红白题字版.pdf",
+          "sha256": "59dc038437bff03d44d05c4c4bf229e290f6bb112a784663a2cd19a6bcb1e549",
+          "bytes": 4777064,
+          "originals": [
+            "宣传片工程/分镜与重剪指南_红白题字版.pdf"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/剪辑台_76秒.blend",
+          "sha256": "6aa9e2168b9fab0f600baf08cf921425084fe9def85103baf36c9cef16554aad",
+          "bytes": 82270,
+          "originals": [
+            "宣传片工程/剪辑台_76秒.blend"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/剪辑台_76秒_红白题字版.blend",
+          "sha256": "bdca3b093f93c180f15a44ac1abd6b53b529ac6b6f04aa2baafb4ca2e6f08e28",
+          "bytes": 82293,
+          "originals": [
+            "宣传片工程/剪辑台_76秒_红白题字版.blend"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/工序说明_可选字幕.srt",
+          "sha256": "c301beaae56c2f6ac676fc8449a089f3f7759a6b478a85f823b9eec984fab2c4",
+          "bytes": 1741,
+          "originals": [
+            "宣传片工程/工序说明_可选字幕.srt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "05-Build-plates.zip",
+      "description": "05  共用画面｜建模与装配",
+      "bytes": 893852166,
+      "sha256": "e8bdb60a2fcd1e1ade8b061fec9d4863ad2d53765aa67c5dfaaa0a5d9b3646b3",
+      "files": [
+        {
+          "path": "云端之上_剪辑工程/Media/B00.mov",
+          "sha256": "2f8439962f656a6d59d2472ca3eb890675bf47822ed5d710c0373272e73d63c5",
+          "bytes": 64913596,
+          "originals": [
+            "云端之上_剪辑工程/Media/B00.mov",
+            "宣传片工程/Media/B00.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/B01.mov",
+          "sha256": "92b89e40a51e42c601c0d601016ae633381ac743ed427ef82f3fb0d175545774",
+          "bytes": 42815336,
+          "originals": [
+            "云端之上_剪辑工程/Media/B01.mov",
+            "宣传片工程/Media/B01.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/B02.mov",
+          "sha256": "9d14057d74d064611fe5f9019058ea6f59d77d9351f1d195925b343ede0ea1d1",
+          "bytes": 57919526,
+          "originals": [
+            "云端之上_剪辑工程/Media/B02.mov",
+            "宣传片工程/Media/B02.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/B03.mov",
+          "sha256": "bb2ed0e550b841e0d9cbc309fa66a93f6d06c125d11fbbd9a8e8ff80edb4618b",
+          "bytes": 108750764,
+          "originals": [
+            "云端之上_剪辑工程/Media/B03.mov",
+            "宣传片工程/Media/B03.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/B04.mov",
+          "sha256": "19276e3eac0841de1055f863981fb81b85b17f575d4c633ccd884e9920da9bd7",
+          "bytes": 91565165,
+          "originals": [
+            "云端之上_剪辑工程/Media/B04.mov",
+            "宣传片工程/Media/B04.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/B05.mov",
+          "sha256": "6af3967ff940ad0c0de9e30ed35fc53be4f10fae07cdf8a815297957634bf768",
+          "bytes": 80811126,
+          "originals": [
+            "云端之上_剪辑工程/Media/B05.mov",
+            "宣传片工程/Media/B05.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/B06.mov",
+          "sha256": "b5428e3dc5da143eb801c24fbe1a43ba27460a473d03b00da7bbb61231d0ca0f",
+          "bytes": 56067272,
+          "originals": [
+            "云端之上_剪辑工程/Media/B06.mov",
+            "宣传片工程/Media/B06.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/B07.mov",
+          "sha256": "c26694124ed71148db76ecf7b95bf5dedc9e1bc7eae1290809593e5de0b15402",
+          "bytes": 58046764,
+          "originals": [
+            "云端之上_剪辑工程/Media/B07.mov",
+            "宣传片工程/Media/B07.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/B08.mov",
+          "sha256": "7091c47e3ce23cc159c28a1925ebd46481260b4b3f0dcca9d49a2d7c3d563eff",
+          "bytes": 58306488,
+          "originals": [
+            "云端之上_剪辑工程/Media/B08.mov",
+            "宣传片工程/Media/B08.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/B09.mov",
+          "sha256": "c3d9886e10ff5037df3012d90fe0bbab5ec77185a51de0aecab1aa70008144bf",
+          "bytes": 56222682,
+          "originals": [
+            "云端之上_剪辑工程/Media/B09.mov",
+            "宣传片工程/Media/B09.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/B10.mov",
+          "sha256": "d285a20e1f8b6a4003cca6554ec15fdf93957f579dbc1b1076a6f8c835a67787",
+          "bytes": 57935583,
+          "originals": [
+            "云端之上_剪辑工程/Media/B10.mov",
+            "宣传片工程/Media/B10.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/B11.mov",
+          "sha256": "73675934493c0019c83da320804597682aa8da86ccd6e7366bab122a3bf95d60",
+          "bytes": 57111280,
+          "originals": [
+            "云端之上_剪辑工程/Media/B11.mov",
+            "宣传片工程/Media/B11.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/B12.mov",
+          "sha256": "340d674ba1064514a828156025b26c915dd814a2ade4d1b321156a6a88934c06",
+          "bytes": 103384560,
+          "originals": [
+            "云端之上_剪辑工程/Media/B12.mov",
+            "宣传片工程/Media/B12.mov"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "06-Render-plates.zip",
+      "description": "06  共用画面｜渲染拆解与全景",
+      "bytes": 560254726,
+      "sha256": "fd0c44af75012632a43300e82e8922addf003b5aed575d2db1786ca9fa657244",
+      "files": [
+        {
+          "path": "云端之上_剪辑工程/Media/C05.mov",
+          "sha256": "dec192cc1bbb61ba5b4d52fa8c11b0263c741a68ee8bbc5dc75c9db3b865e2a7",
+          "bytes": 160109809,
+          "originals": [
+            "云端之上_剪辑工程/Media/C05.mov",
+            "宣传片工程/Media/C05.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/R01.mov",
+          "sha256": "9ccb2cbbd71a7bc87d17f9e6510804f000f7eabb1fb438deba22326512bb9b51",
+          "bytes": 36067340,
+          "originals": [
+            "云端之上_剪辑工程/Media/R01.mov",
+            "宣传片工程/Media/R01.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/R02.mov",
+          "sha256": "3bdaccf69d9f9e698bad9c37a38702b36594f17b2a35901bb5684da5ba66fb6d",
+          "bytes": 45064566,
+          "originals": [
+            "云端之上_剪辑工程/Media/R02.mov",
+            "宣传片工程/Media/R02.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/R03.mov",
+          "sha256": "f4e0bcd59e432da81fa34742ccd6f6606cd6b745a489abd294c2ae6bbbad46b4",
+          "bytes": 57893150,
+          "originals": [
+            "云端之上_剪辑工程/Media/R03.mov",
+            "宣传片工程/Media/R03.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/R04.mov",
+          "sha256": "7d3591ec0bf5f400f02500df9e3106a9e7a1f8ad38d855b12f9320f106ab42ea",
+          "bytes": 38410635,
+          "originals": [
+            "云端之上_剪辑工程/Media/R04.mov",
+            "宣传片工程/Media/R04.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/R05.mov",
+          "sha256": "257e1c5743e79b6cf2410b8687d12cbf41e2746bc87d1285cc5ad9b4c6f1c5b5",
+          "bytes": 50730837,
+          "originals": [
+            "云端之上_剪辑工程/Media/R05.mov",
+            "宣传片工程/Media/R05.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/R06.mov",
+          "sha256": "3028f23588f2ace3e181c1da973173ad6cb8b8ff6a43868647aa302569fdfcad",
+          "bytes": 57110051,
+          "originals": [
+            "云端之上_剪辑工程/Media/R06.mov",
+            "宣传片工程/Media/R06.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/R07.mov",
+          "sha256": "57f3269e70ffd34da7f76cf9494319c31092aa54d2d333e64392b5acdb134fd0",
+          "bytes": 57417302,
+          "originals": [
+            "云端之上_剪辑工程/Media/R07.mov",
+            "宣传片工程/Media/R07.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/R08.mov",
+          "sha256": "1902f4877241b4d2af0dd5910f036f1f0ebff6d54ca92d8f0c34cbd65ac1a063",
+          "bytes": 57449628,
+          "originals": [
+            "云端之上_剪辑工程/Media/R08.mov",
+            "宣传片工程/Media/R08.mov"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "07-Flight-master.zip",
+      "description": "07  云端之上｜46 秒无字 ProRes 母版",
+      "bytes": 982915705,
+      "sha256": "41ca2feff6c3e0401bc12d1601a3e4e321c8f77b8c66ffda293cfb61656a2c8a",
+      "files": [
+        {
+          "path": "云端之上_剪辑工程/Media/Flight.mov",
+          "sha256": "c569c75474473662fab278916967132b73db0c1da4a8ded0faf8f840d2e86ee5",
+          "bytes": 982915523,
+          "originals": [
+            "云端之上_剪辑工程/Media/Flight.mov"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "08-Film-titles.zip",
+      "description": "08  云端之上｜113 秒题字与制图",
+      "bytes": 259305127,
+      "sha256": "3c66b242fe165ac3886118e3342751c852753a007a65f3108d12bcf8009e7aeb",
+      "files": [
+        {
+          "path": "云端之上_剪辑工程/Media/Marks_A.mov",
+          "sha256": "7e1fa868d1d473a4f31fa9239a52e23c9377ab86ad3ca68534d6cb02f95cd5c6",
+          "bytes": 20857353,
+          "originals": [
+            "云端之上_剪辑工程/Media/Marks_A.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/Marks_B.mov",
+          "sha256": "c0430dc3b087fd709e8940f7f057b56c54376d2cefd7a1e98950cb25cb5c8de7",
+          "bytes": 60597422,
+          "originals": [
+            "云端之上_剪辑工程/Media/Marks_B.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/Marks_C.mov",
+          "sha256": "d1fa0b76300496d72c932d4db59e3ed811b650c4ae984b802a318dbd73970c72",
+          "bytes": 5438823,
+          "originals": [
+            "云端之上_剪辑工程/Media/Marks_C.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/Type_A.mov",
+          "sha256": "67a9eb0585aecb2f5175aecf5dc855cec3a23d5be64c32e73081504ca187a1d9",
+          "bytes": 35050611,
+          "originals": [
+            "云端之上_剪辑工程/Media/Type_A.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/Type_B.mov",
+          "sha256": "9dd7de614e43af667eeacabee8dcf6d1acc63d4038dc6cdf4d786092e874d8f4",
+          "bytes": 147009009,
+          "originals": [
+            "云端之上_剪辑工程/Media/Type_B.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/Type_C.mov",
+          "sha256": "eb2b06aa6752bc5a85d8cd293106341a75c3536aa5d65ea67b88af947ea03d5b",
+          "bytes": 23667969,
+          "originals": [
+            "云端之上_剪辑工程/Media/Type_C.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/VSE_Marks_A.mov",
+          "sha256": "6e512971479a09f19ada10ee71492775ec25e2a0972993bde255aad2f7d3fb89",
+          "bytes": 9057407,
+          "originals": [
+            "云端之上_剪辑工程/Media/VSE_Marks_A.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/VSE_Marks_B.mov",
+          "sha256": "01d6aed689f3ff816cad9df8abe5a938f41d96bc96bf60fb795ae231da68a6cf",
+          "bytes": 18617947,
+          "originals": [
+            "云端之上_剪辑工程/Media/VSE_Marks_B.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/VSE_Marks_C.mov",
+          "sha256": "f52ea5f51a12232f026f61ef7d88e53bb6fe6a23a65aacd95002f68bce86a4eb",
+          "bytes": 1815683,
+          "originals": [
+            "云端之上_剪辑工程/Media/VSE_Marks_C.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/VSE_Type_A.mov",
+          "sha256": "d4192fc6c7bfc6a73aa39e2d183a3ee602dfd1ad97076535a17fc4b669242783",
+          "bytes": 13521228,
+          "originals": [
+            "云端之上_剪辑工程/Media/VSE_Type_A.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/VSE_Type_B.mov",
+          "sha256": "49111b13db2ce6214ad157d863bec595214c54acc9f5dfa68f9d63cce8522513",
+          "bytes": 57724055,
+          "originals": [
+            "云端之上_剪辑工程/Media/VSE_Type_B.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/VSE_Type_C.mov",
+          "sha256": "6e200dde2fb753854d8a02e0c5b79c17fdd609828615b337bd9da14d5cd2e7a7",
+          "bytes": 13362956,
+          "originals": [
+            "云端之上_剪辑工程/Media/VSE_Type_C.mov"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "09-Making-of.zip",
+      "description": "09  从零到点火｜76 秒独立镜头与红白题字",
+      "bytes": 417803313,
+      "sha256": "f203cb941d9ff799a254aba5e6ffaf95fb7d25a571450daf16e8e5427b6b0676",
+      "files": [
+        {
+          "path": "云端之上_剪辑工程/Media/C01.mov",
+          "sha256": "ca230b76d88339de2ecc066d128ca2c66292707859dfa30ce33b2a4b748cfac5",
+          "bytes": 58171837,
+          "originals": [
+            "宣传片工程/Media/C01.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/C02.mov",
+          "sha256": "e30815075015f63cb796f3f0894fbfe511ea4a41ed34fae47bf4cb152cb1eed3",
+          "bytes": 46579640,
+          "originals": [
+            "宣传片工程/Media/C02.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/C03.mov",
+          "sha256": "0c6d63f7334a5e9987b2f8da4f052fde2eb4f8489294f59778a89707ff00ea56",
+          "bytes": 46551418,
+          "originals": [
+            "宣传片工程/Media/C03.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/C04.mov",
+          "sha256": "c4891f1778518bc3fc4b6c8e00e76e5d6334d2a692e72ae82398d0197375e906",
+          "bytes": 57941329,
+          "originals": [
+            "宣传片工程/Media/C04.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/Ink_Marks.mov",
+          "sha256": "00ae3a9e4b8d601084623c7ce2e73d401ae84bb5b11fe47ecf7493d930f6c7e5",
+          "bytes": 74881222,
+          "originals": [
+            "宣传片工程/Media/Ink_Marks.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/Ink_Type.mov",
+          "sha256": "a4d567776f578def4d36dc0c94833a8eff9a31c95d0ff655661e9be1802313f3",
+          "bytes": 190631892,
+          "originals": [
+            "宣传片工程/Media/Ink_Type.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/VSE_Ink_Marks.mov",
+          "sha256": "9cd6fe06d588ed5b1136637ca45f3124bdd74f36bbbc0a0d3fe0cb04a1599bfd",
+          "bytes": 23534586,
+          "originals": [
+            "宣传片工程/Media/VSE_Ink_Marks.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/VSE_Ink_Type.mov",
+          "sha256": "5939d2c9ad7b3e0f54f9f4bfc17e9fd03a31080ea672940450c95b57f8b47f05",
+          "bytes": 76240573,
+          "originals": [
+            "宣传片工程/Media/VSE_Ink_Type.mov"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "10-Classic-titles.zip",
+      "description": "10  从零到点火｜初版字幕与制图",
+      "bytes": 760219890,
+      "sha256": "f6c2b3683535064170d966b8cd3cd4ad16560da3f2f7b802958dff86ddd044e9",
+      "files": [
+        {
+          "path": "云端之上_剪辑工程/Media/Marks.mov",
+          "sha256": "500c15b3f34a9ef97f828fbec700475adbdd29e66f112a7351369ceeca064b00",
+          "bytes": 489041901,
+          "originals": [
+            "宣传片工程/Media/Marks.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/Type.mov",
+          "sha256": "9d98188fca6e3515c2b5a62162fc67d6523916c297480d3acfafc6e6be78aabf",
+          "bytes": 171350624,
+          "originals": [
+            "宣传片工程/Media/Type.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/VSE_Marks.mov",
+          "sha256": "f502a6009fe3511ef2ea7c4c58790ba08e1ff3fd66678721647be2f5c6cf5f93",
+          "bytes": 244726155,
+          "originals": [
+            "宣传片工程/Media/VSE_Marks.mov"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/Media/VSE_Type.mov",
+          "sha256": "ae1221994f5e947ca3337008315b7cbd3f60e7de7168cf9b03cf5841b6c282dc",
+          "bytes": 65655017,
+          "originals": [
+            "宣传片工程/Media/VSE_Type.mov"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "11-Stills.zip",
+      "description": "11  渲染图｜13 张大图与预览",
+      "bytes": 460253797,
+      "sha256": "0c7d1deb74f5c280f7b46cb317091fddd72c60baab3ebab7c7125c4f415b4a5e",
+      "files": [
+        {
+          "path": "云端之上_正片六帧.jpg",
+          "sha256": "53890f087ee6858d90bf1c377aca05f6f31f5a6e360c02b358881759bddb3e84",
+          "bytes": 916358,
+          "originals": [
+            "云端之上_正片六帧.jpg"
+          ]
+        },
+        {
+          "path": "全景预览.jpg",
+          "sha256": "570c824b9378de469decac415fb2db1c5ff85965a7deac8101c6d0604c566e14",
+          "bytes": 597061,
+          "originals": [
+            "全景预览.jpg"
+          ]
+        },
+        {
+          "path": "渲染图/01_晨昏线.png",
+          "sha256": "dbb33c7c2e4dee56ee89f5c553ee41082027acc56fa22bf8d2e6cf427fca37a2",
+          "bytes": 39303156,
+          "originals": [
+            "渲染图/01_晨昏线.png"
+          ]
+        },
+        {
+          "path": "渲染图/02_行星喷灯.png",
+          "sha256": "73f94a6e9e0c1ba4b2a44447de91e4c0047b2788cfbb0ec750820efbb32cb1a4",
+          "bytes": 38507619,
+          "originals": [
+            "渲染图/02_行星喷灯.png"
+          ]
+        },
+        {
+          "path": "渲染图/03_高空俯瞰.png",
+          "sha256": "b8d9c77333903a652c31a5e3dcb1d441077b793f5b7cd8b23c4494704cc0f482",
+          "bytes": 42098743,
+          "originals": [
+            "渲染图/03_高空俯瞰.png"
+          ]
+        },
+        {
+          "path": "渲染图/04_矢量喷管.png",
+          "sha256": "364ffa9fe8e619169a97bd2c48f842814c95f037fa12c620288757430850b11b",
+          "bytes": 38723588,
+          "originals": [
+            "渲染图/04_矢量喷管.png"
+          ]
+        },
+        {
+          "path": "渲染图/05_转向执行器.png",
+          "sha256": "62cd3187d3c07e911816afea2c86890ad2511d676a8d17690731e6373a9cc3f8",
+          "bytes": 41447244,
+          "originals": [
+            "渲染图/05_转向执行器.png"
+          ]
+        },
+        {
+          "path": "渲染图/06_聚变井.png",
+          "sha256": "8ca44f6d480e6667d99363228efc5472aa68c88fdc46cb6429a4a2fa10e743ee",
+          "bytes": 42610200,
+          "originals": [
+            "渲染图/06_聚变井.png"
+          ]
+        },
+        {
+          "path": "渲染图/07_冰原入口.png",
+          "sha256": "8612b93fefb8fa1b2bfbcd7b210b2d3084a67551c25b1d0569a784d47cb03eef",
+          "bytes": 38359577,
+          "originals": [
+            "渲染图/07_冰原入口.png"
+          ]
+        },
+        {
+          "path": "渲染图/08_点火核心.png",
+          "sha256": "b3d582cd037746f7b630f61afd0cb1c1a7c94ba8d87d9704c01f1b01a2c70af5",
+          "bytes": 38690515,
+          "originals": [
+            "渲染图/08_点火核心.png"
+          ]
+        },
+        {
+          "path": "渲染图/09_总装轴测.png",
+          "sha256": "34551e19aa5b47fd7d18ad211a5e146aa26e924f4df859d9c446e1361d4d35e4",
+          "bytes": 11078946,
+          "originals": [
+            "渲染图/09_总装轴测.png"
+          ]
+        },
+        {
+          "path": "渲染图/10_热端内构.png",
+          "sha256": "dce594a84ca1dd2e81e4685ec36470159671cd3947aeda9e746dce83bcb2186e",
+          "bytes": 9836432,
+          "originals": [
+            "渲染图/10_热端内构.png"
+          ]
+        },
+        {
+          "path": "渲染图/11_七号内桥.png",
+          "sha256": "21ea63af0c580a0116b217abf0ff53bf168f6bc703ee06fa11d3f1b55efd900b",
+          "bytes": 38647870,
+          "originals": [
+            "渲染图/11_七号内桥.png"
+          ]
+        },
+        {
+          "path": "渲染图/12_运载车队.png",
+          "sha256": "7c46fe239d556c93e0fe97749f00d88cfd4d8fba13e54d24524df2216b7aa37c",
+          "bytes": 40155512,
+          "originals": [
+            "渲染图/12_运载车队.png"
+          ]
+        },
+        {
+          "path": "渲染图/13_点火闸门.png",
+          "sha256": "9df140ee9fbb6efc285d983bec884215f6fe9695f6b0290c0347f020ce27cd8c",
+          "bytes": 39278976,
+          "originals": [
+            "渲染图/13_点火闸门.png"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "12-Screening.zip",
+      "description": "12  试映｜风雪、喷口、联动与开场",
+      "bytes": 202959367,
+      "sha256": "549fa1997a93ec6bdf11838a03d016a6bdf1c145d61a5168a4fc0306a22c7ef5",
+      "files": [
+        {
+          "path": "云端之上_剪辑工程/分段试映/01_七号桥.mp4",
+          "sha256": "6d2468a4e2018216c1c339ecc3c4dcb063b8b41d1d2da919551ee5c564308675",
+          "bytes": 23600616,
+          "originals": [
+            "云端之上_剪辑工程/分段试映/01_七号桥.mp4"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/分段试映/01B_七号桥_60帧对照.mp4",
+          "sha256": "e2c99fb156d4fe4cc8ab9bf29e48426c1c995a2fcaba8354eb1f32ea2bacd73b",
+          "bytes": 23803411,
+          "originals": [
+            "云端之上_剪辑工程/分段试映/01B_七号桥_60帧对照.mp4"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/分段试映/02_北侧支腿与暴风雪.mp4",
+          "sha256": "59693d25190a8d567ec551299b831245feed236fd13f3e6510f36e060c0b1d00",
+          "bytes": 51739578,
+          "originals": [
+            "云端之上_剪辑工程/分段试映/02_北侧支腿与暴风雪.mp4"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/分段试映/03_破云与离子束.mp4",
+          "sha256": "2aa6c85717545283064cd470cda03d6ba5723a5171a679abed41eab3d53213a1",
+          "bytes": 18569754,
+          "originals": [
+            "云端之上_剪辑工程/分段试映/03_破云与离子束.mp4"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/分段试映/03A_喷口破云.mp4",
+          "sha256": "492a4408abf1f718847e6af9d33f5f14044e233743e430078791135be44d2293",
+          "bytes": 9418305,
+          "originals": [
+            "云端之上_剪辑工程/分段试映/03A_喷口破云.mp4"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/分段试映/11.50秒_阵雪.png",
+          "sha256": "b4496b30e73eb133f23503f1160cfe43d4d43f164b82b6544e8749ee335b8100",
+          "bytes": 9926826,
+          "originals": [
+            "云端之上_剪辑工程/分段试映/11.50秒_阵雪.png"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/分段试映/24.46秒_破云.png",
+          "sha256": "1e27c858df68568be4eaf25d82d5037021375ad76b2929a867e89556bbbd8560",
+          "bytes": 9014447,
+          "originals": [
+            "云端之上_剪辑工程/分段试映/24.46秒_破云.png"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/分段试映/26.46秒_喷口与离子束.png",
+          "sha256": "da851f826c77cea1b16dcf92b028b8ebf082b55efe8ae64c04254adc7fdc8bcc",
+          "bytes": 9887307,
+          "originals": [
+            "云端之上_剪辑工程/分段试映/26.46秒_喷口与离子束.png"
+          ]
+        },
+        {
+          "path": "云端之上_剪辑工程/分段试映/从零到点火_片头.mp4",
+          "sha256": "1fab58503449ed66484d6be93c45b0e7bec7a614f897570b00d9d66295bd9821",
+          "bytes": 5271927,
+          "originals": [
+            "云端之上_剪辑工程/分段试映/从零到点火_片头.mp4"
+          ]
+        },
+        {
+          "path": "云端之上_同向喷流试镜.jpg",
+          "sha256": "9e4ec852399cb10215e5d78fb61814101ff409332741ccefff427013ccd6bdec",
+          "bytes": 829074,
+          "originals": [
+            "云端之上_同向喷流试镜.jpg"
+          ]
+        },
+        {
+          "path": "云端之上_喷口联动检视.jpg",
+          "sha256": "61f054eaba3ba386394a4e15c1b7a5b43435af4adbaa69f51dff9e0ed79d0f93",
+          "bytes": 817902,
+          "originals": [
+            "云端之上_喷口联动检视.jpg"
+          ]
+        },
+        {
+          "path": "云端之上_强风雪试镜.jpg",
+          "sha256": "c402b90c94f2a39cc369ef8a26eff3b084f38560cc7aa7923329084dc03a65fc",
+          "bytes": 831915,
+          "originals": [
+            "云端之上_强风雪试镜.jpg"
+          ]
+        },
+        {
+          "path": "云端之上_破云试拍.jpg",
+          "sha256": "89712e81cc06da2ccb738c763c4ca1c18358d1e27cbe214b04dd189dc72fbbe1",
+          "bytes": 529189,
+          "originals": [
+            "云端之上_破云试拍.jpg"
+          ]
+        },
+        {
+          "path": "云端之上_风雪与俯拍试镜.jpg",
+          "sha256": "2bec7356b3c2e06ae90b3dd7c6e42134450dbf35f32a5c29399f5d8dc5d6aa76",
+          "bytes": 785704,
+          "originals": [
+            "云端之上_风雪与俯拍试镜.jpg"
+          ]
+        },
+        {
+          "path": "宣传片工程/片头预览_20秒.mp4",
+          "sha256": "55910f9cd7bd9a9f96ddc2d1cc00c8547e9bb9317b780cc02015ea398f0c6f1e",
+          "bytes": 37930702,
+          "originals": [
+            "宣传片工程/片头预览_20秒.mp4"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "13-Previous-cuts.zip",
+      "description": "13  历史剪辑｜46 秒原混音与 76 秒初版",
+      "bytes": 314759055,
+      "sha256": "a5829c967701f6e27f4af9bc6da91e6f8c957c29b066af60d5437eca3be1a28e",
+      "files": [
+        {
+          "path": "云端之上_一镜到底.mp4",
+          "sha256": "658d1c78b039d1bc354765ff9192aecc8b731576757972562ae376818c7bf7b4",
+          "bytes": 126085284,
+          "originals": [
+            "云端之上_一镜到底.mp4"
+          ]
+        },
+        {
+          "path": "行星发动机_从零到点火.mp4",
+          "sha256": "6ef6162c60c128c369bd16c632229d9496233a673c5dc2bf78743ea092ddcc52",
+          "bytes": 188673469,
+          "originals": [
+            "行星发动机_从零到点火.mp4"
+          ]
+        }
+      ]
+    }
+  ]
+}

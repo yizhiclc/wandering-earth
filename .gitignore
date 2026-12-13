@@ -8,6 +8,9 @@ Thumbs.db
 /frames/
 /downloads/
 /project/
+/rebuild/
+*.local.xml
+*.local-*.xml
 /dist/
 /work/
 /outputs/
