@@ -1,4 +1,8 @@
-# 云端之上 · 苏拉威西三号
+# 流浪地球 · Blender 工程
+
+**[云端之上 · 苏拉威西三号](#云端之上--苏拉威西三号)**　·　**[太空电梯 · SEV-02](#太空电梯--sev-02)**
+
+## 云端之上 · 苏拉威西三号
 
 ![从雪原上空俯瞰苏拉威西三号行星发动机](docs/cover.jpg)
 
@@ -8,7 +12,7 @@
 
 这个 Blender 项目参考了《流浪地球》的行星发动机设计。模型、机械联动、气象效果和镜头均为独立制作。主体中位高度为 8,614 米，环坝外径为 32,570 米。画面采用 1920 × 1080、24 帧/秒。
 
-## 下载工程
+### 下载工程
 
 模型、动画与后期文件在 [v1.0.0](https://github.com/yizhiclc/wandering-earth/releases/tag/v1.0.0) 的附件中。仓库直接包含重建代码、发动机贴图和预览图。只看成片可以直接下载上方的 MP4。
 
@@ -38,14 +42,14 @@ python get_project.py all
 
 **声音**　46 秒独立版含修订后的配乐混音和纯环境声两条可切换音轨。02 中的 `配乐与音效_修订版.wav` 与无字母版 `Flight.mov` 从首帧对齐。113 秒合辑使用单独的配乐剪辑，以便在地球弧光处转到装配段。
 
-## 从哪里开始
+### 从哪里开始
 
 - **改模型**　[发动机重建说明](engine/README.md) · [构建入口](engine/build_engine.py) · [几何与材质](engine/src)。检出完整仓库即可生成总装、检查和点火场景。
 - **改动画**　[场景构建说明](docs/build.md) 包含长镜头、装配与分层渲染的重建步骤。
 - **研究运镜**　[镜头轨迹](flight/flightplan.py) 定义位置、俯仰、滚转和焦距。[时间采样表](flight/path.json) 包含 1,104 帧和首尾各两帧的运动模糊余量。
 - **研究声音**　[环境声合成](flight/soundtrack.py) 按镜头位置生成运输车、风雪、机械、喷流和轨道环境五条音轨。它们可以单独使用。
 
-## 一镜到底
+### 一镜到底
 
 ![七号桥、风雪、破云、贴束、机阵与半球](docs/orbit.jpg)
 
@@ -59,7 +63,7 @@ python get_project.py all
 | 00:33.4 | 机阵铺开，喷流指向共同的后方 |
 | 00:40.6 | 镜头继续后移，露出半个地球 |
 
-## 从零到点火
+### 从零到点火
 
 ![从平面放样、结构搭建到分层渲染](docs/assembly.jpg)
 
@@ -76,8 +80,29 @@ python get_project.py all
 
 [喷口联动侧拍 · 9 秒](https://github.com/yizhiclc/wandering-earth/releases/download/v1.0.0/Nozzle-9s.mp4)　·　[点火短片 · 16 秒](https://github.com/yizhiclc/wandering-earth/releases/download/v1.0.0/Ignition-16s.mp4)
 
-## 素材与署名
+### 素材与署名
 
 - 概念参考为电影《流浪地球》。尺度和结构参考见[重建说明](engine/README.md#参考)。
 - 地表、云层与灯光分布来自 NASA Earth Observatory 的 [Blue Marble](https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography/)、[地形与海深](https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/topography-bathymetry-maps/)、[全球云图](https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/) 和 [Black Marble](https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/)。星空采用 NASA SVS 的 [Deep Star Maps 2020](https://svs.gsfc.nasa.gov/4851/)。
 - 《云端之上》配乐为阿鲲《开启新征程》。项目不包含电影参考视频和原曲 MP3。第三方作品的权利归各自权利人所有。
+
+---
+
+## 太空电梯 · SEV-02
+
+**[一镜到底 · 2K 正片](https://github.com/yizhiclc/wandering-earth/releases/download/sev-02-v1.0.0/SEV-02-Flight-2K.mp4)**　·　[幕后制作 · 2K 花絮](https://github.com/yizhiclc/wandering-earth/releases/download/sev-02-v1.0.0/SEV-02-Making-of-2K.mp4)　·　[正片 · 10-bit HEVC](https://github.com/yizhiclc/wandering-earth/releases/download/sev-02-v1.0.0/SEV-02-Flight-2K-10bit.mp4)　·　[全部下载与素材署名](https://github.com/yizhiclc/wandering-earth/releases/tag/sev-02-v1.0.0)
+
+这个 Blender 工程参考了《流浪地球2》中的太空电梯。镜头跟随 02 号轿厢从海上发射场点火弹射，穿过云层，接入磁力牵引缆，最终抵达 36,000 公里高空的方舟空间站。正片全长 111.5 秒，画面为 2560 × 1066、24 帧/秒。
+
+### 下载太空电梯工程
+
+[sev-02-v1.0.0](https://github.com/yizhiclc/wandering-earth/releases/tag/sev-02-v1.0.0) 的四个工程包可独立解压，请保留各包内的目录结构。工程已在 Blender 5.3.0 下验证。[SHA-256 校验值](https://github.com/yizhiclc/wandering-earth/releases/download/sev-02-v1.0.0/SHA256SUMS.txt)
+
+| 工程包 | 内容与打开方式 |
+| --- | --- |
+| [01 · 一镜到底](https://github.com/yizhiclc/wandering-earth/releases/download/sev-02-v1.0.0/01-SEV-02-Flight.zip) · 734 MB | 打开 `SEV-02_一镜到底_2K_v1.0.blend`。默认场景播放同目录的 MP4，切换到场景 B「02 工位至方舟」可编辑三维长镜头。 |
+| [02 · 三维模型](https://github.com/yizhiclc/wandering-earth/releases/download/sev-02-v1.0.0/02-SEV-02-Models.zip) · 398 MB | 02 号轿厢、海上发射场和方舟国际空间站各有一个独立的 `.blend` 文件。 |
+| [03 · 幕后制作](https://github.com/yizhiclc/wandering-earth/releases/download/sev-02-v1.0.0/03-SEV-02-Making-of.zip) · 648 MB | 打开 `SEV-02_幕后制作_剪辑.blend`，保留同级的 `素材` 文件夹。包内另附 SRT 字幕和章节表。 |
+| [04 · 封面排版](https://github.com/yizhiclc/wandering-earth/releases/download/sev-02-v1.0.0/04-SEV-02-Covers.zip) · 122 MB | 包含 B 站和抖音共六张封面，两个平台的 Blender 排版工程分别放在各自的 `制作文件` 目录。 |
+
+花絮剪辑与封面排版使用微软雅黑粗体、Impact 和 Bahnschrift。
